@@ -7,6 +7,9 @@ export default defineConfig({
   root: __dirname,
   cacheDir: '../../node_modules/.vite/apps/web',
 
+  // 新增 base 配置
+  base: '/micro-app/drawnix/',
+
   server: {
     port: 7200,
     host: 'localhost',
