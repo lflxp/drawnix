@@ -1,6 +1,5 @@
 # 构建阶段
 FROM golang:1.26-alpine AS builder
-# FROM harbor.ks.x/eclipse-che/golang:1.26-alpine AS builder
 
 # 设置工作目录
 WORKDIR /app
@@ -20,7 +19,6 @@ RUN go mod tidy && CGO_ENABLED=0 GOOS=linux go build -o main .
 
 # 运行阶段
 FROM alpine:3.20
-# FROM harbor.ks.x/eclipse-che/alpine:3.20
 
 # 安装 ca-certificates 以支持 HTTPS 请求
 # RUN apk --no-cache add ca-certificates
